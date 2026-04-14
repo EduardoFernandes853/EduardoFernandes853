@@ -3,12 +3,12 @@
 Sou estudante de Ciência da Computação e atualmente estagiário na área técnica, focado em construir sistemas bem estruturados, escaláveis e seguros. 
 
 ### Sobre mim
-- 🎓 Cursando Ciência da Computação no Instituto Federal do Pará (IFPA).
-- 💼 Estagiário na Receita Federal, atuando no suporte e infraestrutura técnica.
-- 🔒 Tenho grande interesse na área de **Segurança da Informação** e redes.
-- 🌱 Atualmente aprimorando meus conhecimentos em **Engenharia de Software (Java)**, **Testes Unitários (JUnit)** e focando no estudo do **Inglês**.
+- Cursando Ciência da Computação no Instituto Federal do Pará (IFPA).
+- Estagiário na Receita Federal, atuando no suporte e infraestrutura técnica.
+- Tenho grande interesse na área de **Segurança da Informação** e redes.
+- Atualmente aprimorando meus conhecimentos em **Engenharia de Software (Java)**, **Testes Unitários (JUnit)** e focando no estudo do **Inglês**.
 
-### 🛠️ Minhas Tecnologias e Ferramentas
+### Minhas Tecnologias e Ferramentas
 <div style="display: inline_block"><br>
   <img align="center" alt="Java" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
   <img align="center" alt="MySQL" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
@@ -18,12 +18,13 @@ Sou estudante de Ciência da Computação e atualmente estagiário na área téc
 
 <br>
 
-### 📈 Estatísticas do GitHub
+### Estatísticas do GitHub
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=EduardoFernandes853&theme=radical&locale=pt_BR"/>
 </div>
 
 <br>
 
-### 📫 Como me encontrar
+### Como me encontrar
 - **E-mail:** [edu85365@gmail.com]
+- **Telefone** [(94)-992622365]
