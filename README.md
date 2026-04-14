@@ -20,8 +20,8 @@ Sou estudante de Ciência da Computação e atualmente estagiário na área téc
 
 ### 📈 Estatísticas do GitHub
 <div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=EduardoFernandes853&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EduardoFernandes853&layout=compact&langs_count=7&theme=radical"/>
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=EduardoFernandes853&show_icons=true&theme=radical&include_all_commits=true&count_private=true&v=1"/>
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EduardoFernandes853&layout=compact&langs_count=7&theme=radical&v=1"/>
 </div>
 
 <br>
